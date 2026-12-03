@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portal Educativo Historia — Historia clara, fuentes verificadas</title>
+    <meta name="description" content="Portal educativo para entender procesos históricos con información breve, contextualizada y verificada. Recorre la historia de China, del imperio a la China actual.">
+    <meta property="og:title" content="Portal Educativo Historia">
+    <meta property="og:description" content="Historia clara, fuentes verificadas. Un recorrido por la historia de China, del imperio a la China actual.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/comunvsnac.jpg">
+    <link rel="icon" type="image/png" href="img/icono_inicio.png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-root="." data-page="inicio">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header id="site-header" class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-text">
+                    <span class="brand-name">Portal Educativo <em>Historia</em></span>
+                </span>
+            </a>
+            <nav class="primary-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a href="historia/index.html">Historia</a></li>
+                    <li><a href="glosario.html">Glosario</a></li>
+                    <li><a href="buscar.html">Buscar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <noscript>
+        <div class="container">
+            <p><strong>Navegación:</strong> <a href="index.html">Inicio</a> · <a href="historia/index.html">Historia</a> · <a href="glosario.html">Glosario</a> · <a href="buscar.html">Buscar</a></p>
+        </div>
+    </noscript>
+
+    <main id="contenido">
+        <section class="home-hero">
+            <div class="container home-hero-grid">
+                <div class="home-hero-copy">
+                    <p class="eyebrow">Portal Educativo Historia</p>
+                    <h1>La historia, explicada con claridad.</h1>
+                    <p class="home-hero-lead">Un portal para entender procesos históricos con información breve, contextualizada y verificada. Recorre la historia de China, desde las dinastías hasta la potencia global que es hoy.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn--primary" href="historia/index.html">
+                            Explorar Historia
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                        </a>
+                        <a class="btn btn--ghost" href="buscar.html">Buscar en el portal</a>
+                    </div>
+                    <dl class="hero-stats">
+                        <div>
+                            <dt>1</dt>
+                            <dd>Tema disponible</dd>
+                        </div>
+                        <div>
+                            <dt>8</dt>
+                            <dd>Páginas de historia</dd>
+                        </div>
+                        <div>
+                            <dt>84 min</dt>
+                            <dd>de lectura guiada</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero-visual">
+                    <figure class="hero-figure">
+                        <img src="img/comunvsnac.jpg" alt="Ilustración de Mao Zedong y Chiang Kai-shek ante las banderas de la Unión Soviética y de la República de China." width="1344" height="756">
+                        <figcaption>
+                            <span class="badge badge--light">Tema disponible</span>
+                            <strong>China: del imperio a la actualidad</strong>
+                            <span>De las dinastías imperiales a la China contemporánea.</span>
+                        </figcaption>
+                    </figure>
+                    <div class="hero-note">
+                        <strong>Fuente histórica</strong>
+                        Cada página incluye fechas, contexto y fuentes para ampliar la información.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt" aria-labelledby="temas-title">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Mapa del portal</p>
+                        <h2 id="temas-title">Explora por tema</h2>
+                    </div>
+                    <p>La primera versión está dedicada a la historia de China, del imperio a la actualidad. La estructura ya está lista para sumar nuevos temas sin rehacer el sitio.</p>
+                </div>
+                <div class="topic-grid" data-topic-cards></div>
+                <noscript>
+                    <p>Activa JavaScript para ver las tarjetas o entra directamente a <a href="historia/index.html">Historia</a>.</p>
+                </noscript>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="ruta-title">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Ruta sugerida</p>
+                        <h2 id="ruta-title">Empieza por aquí</h2>
+                    </div>
+                    <p>Ocho páginas, una secuencia: el contexto imperial, la revolución, la construcción del socialismo, sus crisis, las reformas y los desafíos de la China actual.</p>
+                </div>
+                <div class="feature-grid" data-featured-pages></div>
+                <noscript>
+                    <ol>
+                        <li><a href="historia/dinastias.html">China durante las dinastías</a></li>
+                        <li><a href="historia/mao.html">Mao Tse Tung y la Revolución China</a></li>
+                        <li><a href="historia/revolucion.html">La Revolución China</a></li>
+                        <li><a href="historia/republica.html">La República Popular China</a></li>
+                        <li><a href="historia/gran-salto.html">El Gran Salto Adelante</a></li>
+                        <li><a href="historia/revolucion-cultural.html">La Revolución Cultural</a></li>
+                        <li><a href="historia/actualidad.html">China en la actualidad</a></li>
+                        <li><a href="historia/quiz-final.html">Quiz final: historia de China</a></li>
+                    </ol>
+                </noscript>
+            </div>
+        </section>
+
+        <section class="section section--alt" aria-labelledby="como-title">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Cómo funciona</p>
+                        <h2 id="como-title">Cómo usar el portal</h2>
+                    </div>
+                    <p>No hace falta leerlo todo de una vez. Cada página está pensada para consultarse en pocos minutos y volver cuando lo necesites.</p>
+                </div>
+                <div class="steps">
+                    <article class="step">
+                        <span class="step-number">1</span>
+                        <h3>Lee las ideas clave</h3>
+                        <p>Cada página abre con tres ideas para ubicarte antes de entrar en detalles.</p>
+                    </article>
+                    <article class="step">
+                        <span class="step-number">2</span>
+                        <h3>Consulta la cronología</h3>
+                        <p>Las fechas están ordenadas para que puedas relacionar causas, hechos y consecuencias.</p>
+                    </article>
+                    <article class="step">
+                        <span class="step-number">3</span>
+                        <h3>Comprueba las fuentes</h3>
+                        <p>Al final de cada página encontrarás referencias y la fecha de la última revisión.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="recursos-title">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="section-kicker">Herramientas</p>
+                        <h2 id="recursos-title">Recursos del portal</h2>
+                    </div>
+                    <p>Un glosario para resolver dudas, un buscador para encontrar una página y una sección para saber cómo se elabora el contenido.</p>
+                </div>
+                <div class="resource-grid">
+                    <a class="resource-card" href="glosario.html">
+                        <span class="resource-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5V5.5Z"/></svg>
+                        </span>
+                        <h3>Glosario</h3>
+                        <p>60 términos de historia explicados en una frase, con enlaces a las páginas donde aparecen.</p>
+                    </a>
+                    <a class="resource-card" href="buscar.html">
+                        <span class="resource-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                        </span>
+                        <h3>Buscar</h3>
+                        <p>Encuentra una página, un concepto o un término del glosario sin recorrer todo el menú.</p>
+                    </a>
+                    <a class="resource-card" href="acerca.html">
+                        <span class="resource-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+                        </span>
+                        <h3>Acerca del portal</h3>
+                        <p>Cómo se organiza el contenido, qué criterios de revisión se siguen y cómo se pueden citar las fuentes.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+        <div class="container footer-bottom">
+            <p>© 2026 Portal Educativo Historia</p>
+            <p>Contenido educativo · Fuentes citadas en cada página</p>
+        </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script src="js/layout.js"></script>
+</body>
+</html>

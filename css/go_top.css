@@ -1,0 +1,47 @@
+#go-top-container{
+    position: fixed;
+    right: -100px;
+    bottom: 40px;
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    border: 1px solid white;
+    border-radius: 20%;
+
+    transition: all 0.5s;
+    transform-origin: left;
+    transform-origin: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#go-top-container:hover{
+    transform: scale(1.5);
+    cursor: pointer;
+}
+#lines-container{
+    width: 30.95px;
+    height: 30.95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.icon-go-top{
+    width: 4px;
+    height: 30px;
+    border-radius: 2px;
+    background-color: white;
+}
+#left-line{
+    transform: rotate(30deg);
+}
+#right-line{
+    transform: rotate(-30deg);
+}
+#go-top-container.show{
+    display: flex;
+}
+.show{
+    right: 50px;
+}

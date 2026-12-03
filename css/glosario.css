@@ -1,0 +1,6 @@
+.selection:target{
+  background-color: yellow;
+}
+.selection:not(:target){
+  background-color: none;
+}

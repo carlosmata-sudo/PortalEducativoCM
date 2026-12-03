@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prueba móvil</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ddd; }
+  iframe { display: block; width: 390px; height: 844px; border: 0; background: #fff; }
+</style>
+</head>
+<body>
+<iframe id="marco" title="Vista móvil"></iframe>
+<script>
+  var params = new URLSearchParams(window.location.search);
+  document.getElementById("marco").src = params.get("p") || "index.html";
+</script>
+</body>
+</html>

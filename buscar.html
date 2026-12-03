@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Buscar en el portal | Portal Educativo Historia</title>
+    <meta name="description" content="Buscador del Portal Educativo Historia: encuentra páginas, conceptos y términos del glosario sobre la historia de China, del imperio a la actualidad.">
+    <link rel="icon" type="image/png" href="img/icono_inicio.png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body data-root="." data-page="buscar">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header id="site-header" class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-text">
+                    <span class="brand-name">Portal Educativo <em>Historia</em></span>
+                </span>
+            </a>
+            <nav class="primary-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="historia/index.html">Historia</a></li>
+                    <li><a href="glosario.html">Glosario</a></li>
+                    <li><a href="buscar.html" aria-current="page">Buscar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <noscript>
+        <div class="container">
+            <p><strong>Navegación:</strong> <a href="index.html">Inicio</a> · <a href="historia/index.html">Historia</a> · <a href="glosario.html">Glosario</a> · <a href="buscar.html">Buscar</a></p>
+        </div>
+    </noscript>
+
+    <main id="contenido">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumbs" data-breadcrumbs aria-label="Ruta de navegación"></nav>
+                <h1 class="page-title">Buscar en el portal</h1>
+                <p class="page-subtitle">Encuentra una página, un concepto histórico o un término del glosario. Puedes buscar por nombre, fecha o palabra clave.</p>
+            </div>
+        </section>
+
+        <section class="search-page">
+            <div class="container container--narrow" data-search-page>
+                <div class="search-panel">
+                    <form class="search-form" role="search" action="buscar.html" method="get">
+                        <label class="visually-hidden" for="q">Buscar en el portal</label>
+                        <input type="search" id="q" name="q" placeholder="Ejemplo: Mao, Qing, Gran Salto, Liu Shaoqi…" autocomplete="off" spellcheck="false">
+                        <button class="btn btn--primary" type="submit">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                            Buscar
+                        </button>
+                    </form>
+
+                    <div class="search-suggestions">
+                        <span>Prueba con:</span>
+                        <button type="button" data-search-suggestion="Mao">Mao</button>
+                        <button type="button" data-search-suggestion="Qing">Qing</button>
+                        <button type="button" data-search-suggestion="Gran Salto">Gran Salto</button>
+                        <button type="button" data-search-suggestion="Liu Shaoqi">Liu Shaoqi</button>
+                        <button type="button" data-search-suggestion="reformas">Reformas</button>
+                    </div>
+                </div>
+
+                <p class="search-status" data-search-status aria-live="polite"></p>
+                <div class="search-results" data-search-results></div>
+
+                <noscript>
+                    <div class="callout callout--info">
+                        <h2>Buscador sin JavaScript</h2>
+                        <p>El buscador necesita JavaScript para funcionar. Puedes consultar directamente las páginas de <a href="historia/index.html">Historia</a> o el <a href="glosario.html">glosario</a>.</p>
+                    </div>
+                </noscript>
+            </div>
+        </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer">
+        <div class="container footer-bottom">
+            <p>© 2026 Portal Educativo Historia</p>
+            <p>Contenido educativo · Fuentes citadas en cada página</p>
+        </div>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script src="js/layout.js"></script>
+</body>
+</html>

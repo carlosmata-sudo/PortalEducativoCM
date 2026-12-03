@@ -1,0 +1,41 @@
+#body{
+    background-color: #FF0000;
+}
+    #h1{
+color: aliceblue;
+text-align: center;
+font-size: 40px;
+font-family: 'Cabin Sketch', cursive;
+    }
+#img{
+
+    padding-top: 5%;
+padding: 5%;
+padding-left: 25%;
+
+}
+#im{
+    padding-left: 25%;
+    padding-top: 5%;
+
+}
+  
+  button {
+   display: block;
+    width: 25%;
+    background-color: rgba(220, 20, 60, 0.473);
+    color:  rgb(240, 250, 104);
+    display: inline-block;
+    text-align: center;
+    font-size: 30px;
+    border: none;
+    align-items: left;
+    
+    cursor: pointer;
+  }    
+  button:hover {
+    background-color: rgba(245, 245, 45, 0.479);
+    color:  crimson;
+
+  }
+

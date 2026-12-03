@@ -1,0 +1,18 @@
+#cont-videos{
+    width: 100%;
+    /* justify-content: space-around; */
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+.videos{
+    width: auto;
+    height: 330px;
+    /* border-radius: 10px; */
+    border: 3px solid gray;
+}
+#video-left{
+    margin: 20px 25px 20px 30px;
+}
+#video-right{
+    margin: 20px 30px 20px 25px;
+}

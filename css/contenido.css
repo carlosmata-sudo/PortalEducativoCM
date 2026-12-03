@@ -1,0 +1,71 @@
+#contenedor-contenido{
+    width: 100%;
+    height: auto;
+    background-color: #FFFACD;
+    /* background-color: rgb(162, 190, 164); */
+    padding: 50px 0px 150px 0px;
+}
+.contenido{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+}
+.contenedor-mitad{
+    width: 45%;
+    height: auto;
+    padding: 10px;
+
+    font-size: 140%;
+}
+.contenedor-title{
+    width: 100%;
+    text-align: center;
+    margin: 50px 0px 100px 0px;
+    font-size: 150%;
+}
+.images{
+    display: flex;
+    justify-content: center;
+}
+.nota_ten_presente{
+    width: 100%;
+    height: auto;
+    padding: 1px 10px 10px 10px;
+    background-color: rgb(186, 149, 92);
+    border-radius: 20px;
+    color: white;
+}
+#mas-info{
+    width: 80%;
+    height: auto;
+    margin-left: 10%;
+    padding: 10px;
+    background-color: rgb(238, 229, 215);
+    border-radius: 20px;
+    border: 2px solid rgb(186, 149, 92);
+}
+#mas-info1{
+    width: 80%;
+    height: auto;
+    margin-right: 10%;
+    padding: 10px;
+    background-color: rgb(238, 229, 215);
+    border-radius: 20px;
+    border: 2px solid rgb(186, 149, 92);
+
+}
+.qr-conocer-mas{
+    width: 30%;
+    margin-left: 35%;
+}
+.qr-conocer-mas1{
+    width: 30%;
+    margin-right: 35%;
+}
+#link-pdf{
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 150%;
+}

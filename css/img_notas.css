@@ -1,0 +1,53 @@
+.imagen-inicio{
+    margin-top: 5px;
+    width: 100%;
+}
+#contenedor-notas{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+.contenedor-concepto{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    width: 20%;
+    height: auto;
+    border: 2px solid gray;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px 5px 10px 5px;
+
+    min-width: 250px;
+
+    font-size: 120%;
+    font-family: sans-serif;
+}
+.contenedor-frase{
+    width: 85%;
+    height: 200px;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background-image: url('../img/fondo_rojo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    color: rgb(252, 198, 202);
+    font-family: fantasy;
+    
+}
+.linea-frase{
+    width: 85%;
+    height: 5px;
+    background-color: rgb(252, 198, 202);
+}
